@@ -1,0 +1,56 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="34" x2="1120" y2="596" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1714"/>
+      <stop offset="0.48" stop-color="#142D28"/>
+      <stop offset="1" stop-color="#101C26"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="116" y1="122" x2="540" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182A36"/>
+      <stop offset="1" stop-color="#0C141D"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="210" y1="196" x2="410" y2="382" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64F1C8"/>
+      <stop offset="1" stop-color="#55A8FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="592" y1="418" x2="918" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64F1C8"/>
+      <stop offset="1" stop-color="#8EC8FF"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.22">
+    <circle cx="184" cy="110" r="96" fill="#64F1C8"/>
+    <circle cx="1018" cy="130" r="94" fill="#62A8FF"/>
+    <circle cx="910" cy="516" r="116" fill="#F3C765"/>
+  </g>
+
+  <rect x="86" y="80" width="1028" height="470" rx="32" fill="#0B1118" stroke="white" stroke-opacity="0.08"/>
+
+  <rect x="132" y="136" width="396" height="276" rx="24" fill="url(#screen)" stroke="#2E4B58"/>
+  <rect x="188" y="452" width="284" height="20" rx="10" fill="#1D3037"/>
+  <rect x="250" y="472" width="160" height="22" rx="11" fill="#1D3037"/>
+
+  <rect x="232" y="198" width="194" height="154" rx="24" fill="url(#chip)"/>
+  <rect x="256" y="222" width="146" height="106" rx="16" fill="#0C1720" fill-opacity="0.82"/>
+  <text x="329" y="286" text-anchor="middle" fill="#EAFBFF" font-size="38" font-weight="800" font-family="Segoe UI, Arial, sans-serif">AI</text>
+  <path d="M210 232H232" stroke="#64F1C8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M210 276H232" stroke="#64F1C8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M210 320H232" stroke="#64F1C8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M426 232H448" stroke="#55A8FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M426 276H448" stroke="#55A8FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M426 320H448" stroke="#55A8FF" stroke-width="6" stroke-linecap="round"/>
+
+  <text x="590" y="164" fill="#A4F2DD" font-size="23" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">WINDOWS LOCAL AI · BUILD 2026</text>
+  <text x="590" y="244" fill="white" font-size="50" font-weight="800" font-family="Segoe UI, Arial, sans-serif">Windows 真的要变成</text>
+  <text x="590" y="307" fill="white" font-size="50" font-weight="800" font-family="Segoe UI, Arial, sans-serif">本地 AI 电脑了</text>
+  <text x="590" y="369" fill="#D5E7E5" font-size="28" font-weight="700" font-family="Segoe UI, Arial, sans-serif">Foundry Local · Windows AI PC</text>
+
+  <rect x="590" y="418" width="394" height="58" rx="29" fill="url(#accent)"/>
+  <text x="787" y="455" text-anchor="middle" fill="#0B1620" font-size="25" font-weight="800" font-family="Segoe UI, Arial, sans-serif">普通用户该关注什么？</text>
+</svg>

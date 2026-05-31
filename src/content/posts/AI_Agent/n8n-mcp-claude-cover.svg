@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="cvrtitle cvrdesc">
+  <title id="cvrtitle">n8n + MCP 自动化工作流实战</title>
+  <desc id="cvrdesc">Cover image for an article about connecting n8n and Claude via MCP to build automation workflows with natural language.</desc>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap');
+      .f-inter { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; }
+      .f-mono  { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0c0818" />
+      <stop offset="52%"  stop-color="#180f38" />
+      <stop offset="100%" stop-color="#0b2440" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.03" />
+    </linearGradient>
+    <linearGradient id="chip1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="chip2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+    <linearGradient id="chip3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1090" cy="90"  r="200" fill="#818cf8" opacity="0.07" />
+  <circle cx="70"   cy="555" r="240" fill="#fb923c" opacity="0.06" />
+  <circle cx="590"  cy="315" r="280" fill="#a78bfa" opacity="0.03" />
+
+  <!-- card frame -->
+  <rect x="68" y="62" width="1064" height="506" rx="28"
+        fill="url(#glass)" stroke="#c4b5fd" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- eyebrow -->
+  <text x="112" y="136" class="f-inter"
+        font-size="13" font-weight="500" fill="#a78bfa" letter-spacing="4" opacity="0.85">
+    N8N · MCP · CLAUDE · WORKFLOW AUTOMATION
+  </text>
+
+  <!-- main title -->
+  <text x="112" y="222" class="f-inter"
+        font-size="68" font-weight="700" fill="#f8fafc" letter-spacing="-1">
+    n8n + MCP 实战
+  </text>
+
+  <!-- subtitle -->
+  <text x="112" y="292" class="f-inter"
+        font-size="36" font-weight="600" fill="#e2e8f0" letter-spacing="-0.5">
+    让 Claude 帮你搭自动化流程
+  </text>
+
+  <!-- description -->
+  <text x="112" y="346" class="f-inter"
+        font-size="22" font-weight="400" fill="#a5b4fc" letter-spacing="0.2">
+    用自然语言描述需求，AI 直接生成并推送 workflow
+  </text>
+
+  <!-- pill tags — text-anchor="middle" at cx of each pill -->
+  <!-- pill 1: MCP  x=112, w=104  cx=164 -->
+  <rect x="112" y="400" width="104" height="40" rx="20" fill="url(#chip1)" />
+  <text x="164" y="426" class="f-inter"
+        font-size="16" font-weight="600" fill="#1e1b4b"
+        text-anchor="middle">MCP</text>
+
+  <!-- pill 2: n8n  x=228, w=88  cx=272 -->
+  <rect x="228" y="400" width="88" height="40" rx="20" fill="url(#chip2)" />
+  <text x="272" y="426" class="f-inter"
+        font-size="16" font-weight="600" fill="#431407"
+        text-anchor="middle">n8n</text>
+
+  <!-- pill 3: Claude Code  x=328, w=152  cx=404 -->
+  <rect x="328" y="400" width="152" height="40" rx="20" fill="url(#chip3)" />
+  <text x="404" y="426" class="f-inter"
+        font-size="16" font-weight="600" fill="#052e16"
+        text-anchor="middle">Claude Code</text>
+
+  <!-- pill 4: n8n-MCP  x=492, w=120  cx=552 -->
+  <rect x="492" y="400" width="120" height="40" rx="20"
+        fill="none" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="552" y="426" class="f-inter"
+        font-size="16" font-weight="500" fill="#c4b5fd"
+        text-anchor="middle">n8n-MCP</text>
+
+  <!-- ─── right panel: 3 flow cards ─── -->
+  <!-- card 1 -->
+  <rect x="772" y="116" width="292" height="112" rx="16"
+        fill="#110c26" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="918" y="158" class="f-inter"
+        font-size="22" font-weight="600" fill="#c4b5fd"
+        text-anchor="middle">你说需求</text>
+  <text x="918" y="192" class="f-mono"
+        font-size="15" font-weight="400" fill="#94a3b8"
+        text-anchor="middle">帮我每天发邮件摘要</text>
+
+  <!-- arrow 1→2 -->
+  <line x1="918" y1="228" x2="918" y2="250"
+        stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7" />
+  <polygon points="910,247 918,262 926,247" fill="#a78bfa" opacity="0.7" />
+
+  <!-- card 2 -->
+  <rect x="772" y="262" width="292" height="112" rx="16"
+        fill="#110c26" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="918" y="304" class="f-inter"
+        font-size="22" font-weight="600" fill="#fdba74"
+        text-anchor="middle">Claude 生成</text>
+  <text x="918" y="338" class="f-mono"
+        font-size="15" font-weight="400" fill="#94a3b8"
+        text-anchor="middle">workflow JSON → n8n</text>
+
+  <!-- arrow 2→3 -->
+  <line x1="918" y1="374" x2="918" y2="396"
+        stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7" />
+  <polygon points="910,393 918,408 926,393" fill="#fb923c" opacity="0.7" />
+
+  <!-- card 3 -->
+  <rect x="772" y="408" width="292" height="112" rx="16"
+        fill="#110c26" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" />
+  <text x="918" y="450" class="f-inter"
+        font-size="22" font-weight="600" fill="#6ee7b7"
+        text-anchor="middle">自动运行</text>
+  <text x="918" y="484" class="f-mono"
+        font-size="15" font-weight="400" fill="#94a3b8"
+        text-anchor="middle">激活 → 定时触发</text>
+</svg>

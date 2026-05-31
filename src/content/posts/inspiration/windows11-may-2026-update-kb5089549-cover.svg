@@ -1,0 +1,48 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="88" y1="42" x2="1110" y2="592" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101318"/>
+      <stop offset="0.5" stop-color="#1E2B36"/>
+      <stop offset="1" stop-color="#111921"/>
+    </linearGradient>
+    <linearGradient id="win" x1="146" y1="152" x2="472" y2="458" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5CC8FF"/>
+      <stop offset="1" stop-color="#2B74D8"/>
+    </linearGradient>
+    <linearGradient id="warn" x1="204" y1="178" x2="410" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.22">
+    <circle cx="178" cy="114" r="96" fill="#5CC8FF"/>
+    <circle cx="1020" cy="142" r="94" fill="#F97316"/>
+    <circle cx="900" cy="512" r="116" fill="#2B74D8"/>
+  </g>
+
+  <rect x="82" y="78" width="1036" height="474" rx="32" fill="#0B1118" stroke="white" stroke-opacity="0.08"/>
+
+  <rect x="134" y="132" width="384" height="346" rx="26" fill="#101923" stroke="#263849"/>
+  <rect x="178" y="176" width="130" height="130" rx="12" fill="url(#win)"/>
+  <rect x="322" y="176" width="130" height="130" rx="12" fill="#17324D"/>
+  <rect x="178" y="320" width="130" height="130" rx="12" fill="#17324D"/>
+  <rect x="322" y="320" width="130" height="130" rx="12" fill="url(#win)"/>
+
+  <path d="M315 208L408 370H222L315 208Z" fill="url(#warn)"/>
+  <path d="M315 260V326" stroke="#111921" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="315" cy="354" r="8" fill="#111921"/>
+
+  <text x="572" y="162" fill="#94D8FF" font-size="23" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">WINDOWS 11 UPDATE · MAY 2026</text>
+  <text x="572" y="247" fill="white" font-size="55" font-weight="800" font-family="Segoe UI, Arial, sans-serif">五月更新又翻车？</text>
+  <text x="572" y="310" fill="white" font-size="55" font-weight="800" font-family="Segoe UI, Arial, sans-serif">KB5089549 安装失败</text>
+  <text x="572" y="372" fill="#D7E3EC" font-size="29" font-weight="700" font-family="Segoe UI, Arial, sans-serif">网速变慢 · 0x800f0922 · EFI 分区空间不足</text>
+
+  <rect x="572" y="420" width="432" height="58" rx="29" fill="#FFD166"/>
+  <text x="788" y="457" text-anchor="middle" fill="#111921" font-size="25" font-weight="800" font-family="Segoe UI, Arial, sans-serif">普通用户要不要立刻更新？</text>
+</svg>
