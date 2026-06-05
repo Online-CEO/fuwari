@@ -1,0 +1,67 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="78" y1="34" x2="1122" y2="596" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D161D"/>
+      <stop offset="0.5" stop-color="#193144"/>
+      <stop offset="1" stop-color="#101821"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="86" y1="78" x2="1116" y2="552" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1118"/>
+      <stop offset="1" stop-color="#080E14"/>
+    </linearGradient>
+    <linearGradient id="card" x1="128" y1="130" x2="478" y2="486" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20384D"/>
+      <stop offset="1" stop-color="#111D28"/>
+    </linearGradient>
+    <linearGradient id="lobster" x1="162" y1="142" x2="428" y2="386" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AF0D8"/>
+      <stop offset="1" stop-color="#68A9FF"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="560" y1="420" x2="972" y2="478" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AF0D8"/>
+      <stop offset="1" stop-color="#A9CBFF"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.22">
+    <circle cx="174" cy="116" r="96" fill="#62E9D1"/>
+    <circle cx="1018" cy="126" r="98" fill="#6DAAFF"/>
+    <circle cx="922" cy="520" r="118" fill="#F0C867"/>
+  </g>
+
+  <rect x="70" y="78" width="1060" height="474" rx="34" fill="url(#panel)" stroke="white" stroke-opacity="0.08"/>
+
+  <rect x="126" y="132" width="386" height="346" rx="28" fill="url(#card)" stroke="white" stroke-opacity="0.08"/>
+
+  <g transform="translate(0 2)">
+    <ellipse cx="319" cy="244" rx="78" ry="66" fill="url(#lobster)"/>
+    <circle cx="292" cy="216" r="34" fill="#EAFBFF"/>
+    <circle cx="346" cy="216" r="34" fill="#EAFBFF"/>
+    <circle cx="292" cy="216" r="6" fill="#142534"/>
+    <circle cx="346" cy="216" r="6" fill="#142534"/>
+    <path d="M283 286C301 270 337 270 355 286" stroke="#EAFBFF" stroke-width="14" stroke-linecap="round"/>
+    <path d="M252 208C230 190 210 174 196 144" stroke="#7AF0D8" stroke-width="10" stroke-linecap="round"/>
+    <path d="M386 208C408 190 428 174 442 144" stroke="#68A9FF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M194 144C180 132 170 112 178 96C196 106 208 122 210 142" stroke="#7AF0D8" stroke-width="10" stroke-linecap="round"/>
+    <path d="M444 144C458 132 468 112 460 96C442 106 430 122 428 142" stroke="#68A9FF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M244 304L222 334" stroke="#7AF0D8" stroke-width="10" stroke-linecap="round"/>
+    <path d="M394 304L416 334" stroke="#68A9FF" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <rect x="174" y="368" width="284" height="18" rx="9" fill="#284356"/>
+  <rect x="174" y="400" width="224" height="16" rx="8" fill="#22394D"/>
+  <rect x="174" y="430" width="148" height="14" rx="7" fill="#70EBD6"/>
+
+  <text x="560" y="158" fill="#A5EEE2" font-size="23" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">MICROSOFT SCOUT · BUILD 2026</text>
+  <text x="560" y="236" fill="white" font-size="50" font-weight="800" font-family="Segoe UI, Arial, sans-serif">微软也开始做</text>
+  <text x="560" y="296" fill="white" font-size="50" font-weight="800" font-family="Segoe UI, Arial, sans-serif">“小龙虾式”个人 Agent</text>
+  <text x="560" y="360" fill="#D6E8E6" font-size="27" font-weight="700" font-family="Segoe UI, Arial, sans-serif">OpenClaw + WorkIQ + Teams / Outlook</text>
+
+  <rect x="560" y="412" width="454" height="58" rx="29" fill="url(#badge)"/>
+  <text x="787" y="449" text-anchor="middle" fill="#0B1620" font-size="24" font-weight="800" font-family="Segoe UI, Arial, sans-serif">工作型 AI Agent 到底想解决什么？</text>
+</svg>

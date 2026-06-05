@@ -1,0 +1,63 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="36" x2="1118" y2="596" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1117"/>
+      <stop offset="0.48" stop-color="#172332"/>
+      <stop offset="1" stop-color="#0F151D"/>
+    </linearGradient>
+    <linearGradient id="terminal" x1="92" y1="96" x2="716" y2="522" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#161B22"/>
+      <stop offset="1" stop-color="#0B1016"/>
+    </linearGradient>
+    <linearGradient id="agent" x1="728" y1="150" x2="1072" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F3B4D"/>
+      <stop offset="1" stop-color="#111923"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="178" y1="156" x2="1020" y2="496" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71F0D6"/>
+      <stop offset="1" stop-color="#76AEFF"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.22">
+    <circle cx="180" cy="116" r="96" fill="#71F0D6"/>
+    <circle cx="1022" cy="132" r="96" fill="#76AEFF"/>
+    <circle cx="910" cy="516" r="116" fill="#F2C86C"/>
+  </g>
+
+  <rect x="70" y="78" width="1060" height="474" rx="34" fill="#080D13" stroke="white" stroke-opacity="0.08"/>
+
+  <rect x="118" y="130" width="620" height="370" rx="24" fill="url(#terminal)" stroke="#263645"/>
+  <rect x="118" y="130" width="620" height="48" rx="24" fill="#202B36"/>
+  <circle cx="150" cy="154" r="6" fill="#F05A45"/>
+  <circle cx="174" cy="154" r="6" fill="#F3C765"/>
+  <circle cx="198" cy="154" r="6" fill="#66D18F"/>
+  <text x="232" y="160" fill="#B7C8D6" font-size="15" font-weight="700" font-family="Consolas, monospace">PowerShell · Intelligent Terminal</text>
+
+  <text x="154" y="220" fill="#71F0D6" font-size="22" font-family="Consolas, monospace">PS A:\workspace&gt;</text>
+  <text x="330" y="220" fill="#E6EEF6" font-size="22" font-family="Consolas, monospace"> pnpm build</text>
+  <text x="154" y="264" fill="#F4B96A" font-size="20" font-family="Consolas, monospace">error</text>
+  <text x="222" y="264" fill="#D8E4EC" font-size="20" font-family="Consolas, monospace"> command failed with exit code 1</text>
+  <text x="154" y="308" fill="#8BA4B8" font-size="20" font-family="Consolas, monospace">AI detected a fixable terminal error</text>
+  <rect x="154" y="346" width="448" height="16" rx="8" fill="#203142"/>
+  <rect x="154" y="382" width="374" height="16" rx="8" fill="#1C2A38"/>
+  <rect x="154" y="418" width="246" height="16" rx="8" fill="#71F0D6"/>
+
+  <rect x="768" y="130" width="314" height="370" rx="24" fill="url(#agent)" stroke="#355166"/>
+  <text x="806" y="178" fill="#A6F0E3" font-size="18" font-weight="800" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">AGENT PANEL</text>
+  <rect x="806" y="214" width="226" height="16" rx="8" fill="#28465A"/>
+  <rect x="806" y="246" width="196" height="16" rx="8" fill="#253D50"/>
+  <rect x="806" y="278" width="240" height="16" rx="8" fill="#253D50"/>
+  <rect x="806" y="326" width="214" height="44" rx="14" fill="url(#accent)"/>
+  <text x="913" y="355" text-anchor="middle" fill="#0B1620" font-size="18" font-weight="800" font-family="Segoe UI, Arial, sans-serif">Preview Fix</text>
+  <rect x="806" y="392" width="226" height="16" rx="8" fill="#28465A"/>
+  <rect x="806" y="424" width="166" height="16" rx="8" fill="#253D50"/>
+
+  <text x="118" y="584" fill="#9DEBDE" font-size="22" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">MICROSOFT BUILD 2026</text>
+  <text x="430" y="584" fill="white" font-size="34" font-weight="800" font-family="Segoe UI, Arial, sans-serif">Intelligent Terminal 0.1</text>
+</svg>
