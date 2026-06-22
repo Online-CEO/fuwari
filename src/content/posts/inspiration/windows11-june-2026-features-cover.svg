@@ -1,0 +1,50 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="40" x2="1118" y2="594" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E151C"/>
+      <stop offset="0.5" stop-color="#193048"/>
+      <stop offset="1" stop-color="#111821"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="138" y1="142" x2="472" y2="472" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65CFFF"/>
+      <stop offset="1" stop-color="#2B73D8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="574" y1="420" x2="1002" y2="482" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76E6D2"/>
+      <stop offset="1" stop-color="#A7C9FF"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1200" height="630" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.22">
+    <circle cx="176" cy="116" r="96" fill="#65CFFF"/>
+    <circle cx="1018" cy="136" r="96" fill="#76E6D2"/>
+    <circle cx="918" cy="516" r="118" fill="#F2C86C"/>
+  </g>
+
+  <rect x="78" y="76" width="1044" height="478" rx="34" fill="#080D13" stroke="white" stroke-opacity="0.08"/>
+
+  <rect x="136" y="136" width="362" height="354" rx="28" fill="#101923" stroke="#263849"/>
+  <rect x="178" y="178" width="128" height="128" rx="16" fill="url(#tile)"/>
+  <rect x="322" y="178" width="128" height="128" rx="16" fill="#1A334B"/>
+  <rect x="178" y="322" width="128" height="128" rx="16" fill="#1A334B"/>
+  <rect x="322" y="322" width="128" height="128" rx="16" fill="url(#tile)"/>
+
+  <path d="M242 218V266" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <path d="M220 242H264" stroke="white" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="386" cy="242" r="30" stroke="#76E6D2" stroke-width="10"/>
+  <path d="M364 376H408" stroke="#76E6D2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M386 354V398" stroke="#76E6D2" stroke-width="12" stroke-linecap="round"/>
+
+  <text x="572" y="160" fill="#99DAFF" font-size="23" font-weight="700" font-family="Segoe UI, Arial, sans-serif" letter-spacing="2">WINDOWS 11 · JUNE 2026</text>
+  <text x="572" y="242" fill="white" font-size="46" font-weight="800" font-family="Segoe UI, Arial, sans-serif">六月新功能盘点</text>
+  <text x="572" y="305" fill="white" font-size="46" font-weight="800" font-family="Segoe UI, Arial, sans-serif">哪些普通用户真用得上？</text>
+  <text x="572" y="368" fill="#D7E5EC" font-size="28" font-weight="700" font-family="Segoe UI, Arial, sans-serif">Screen Tint · 低延迟模式 · NPU 监控</text>
+
+  <rect x="572" y="420" width="438" height="58" rx="29" fill="url(#accent)"/>
+  <text x="791" y="457" text-anchor="middle" fill="#0B1620" font-size="25" font-weight="800" font-family="Segoe UI, Arial, sans-serif">从普通用户角度看这次更新</text>
+</svg>
