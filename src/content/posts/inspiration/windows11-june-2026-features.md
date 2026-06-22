@@ -1,6 +1,6 @@
 ---
 title: Windows 11 六月新功能盘点：Screen Tint、低延迟模式、NPU 监控，哪些普通用户真用得上？
-published: 2026-06-22
+published: 2026-06-18
 description: 'Windows 11 2026 年 6 月更新和 Insider 预览带来了一批新功能，包括 Screen Tint、Low Latency Profile、任务管理器 NPU 监控、Shared Audio、文件资源管理器改进和 Windows Search 优化。本文从普通用户角度判断哪些功能最值得关注。'
 image: './windows11-june-2026-features-cover.svg'
 tags: [Windows 11, Screen Tint, Low Latency Profile, NPU, Windows Update]
