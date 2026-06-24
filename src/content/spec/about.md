@@ -22,6 +22,7 @@
 
 | 分类 | 内容示例 |
 | --- | --- |
+| 🤖 **AI 教程与动态** | 热门模型、本地部署、自动化技巧 |
 | 🔧 **自动化实战** | PLC 通信调试、Python 脚本提效、工业协议踩坑记录 |
 | 🪟 **Windows 调优** | 注册表技巧、PowerShell 自动化、组策略/安全设置 |
 | ⚡ **效率工具链** | AutoHotkey 脚本、Obsidian 工作流、命令行神器推荐 |
@@ -56,6 +57,10 @@
 生活侧:
   - 记录: 手机摄影 + 轻修图
   - 放松: 手冲咖啡 / 科幻影视 / 城市骑行
+
+AI 助手侧:
+  - AI Chat: Chatgpt / Deepseek / Gemini / Qwen
+  - AI Agents: OpenClaw / Codex / Cluade / 
 ```
 
 ---
