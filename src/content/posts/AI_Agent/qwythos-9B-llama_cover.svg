@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="cvrtitle cvrdesc">
+  <title id="cvrtitle">Qwythos-9B 本地推理模型安装指南</title>
+  <desc id="cvrdesc">Cover image for an article about Qwythos-9B, an open-source reasoning model distilled from Claude Mythos traces, and how to run it on Windows.</desc>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap');
+      .f-inter { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; }
+      .f-mono  { font-family: 'JetBrains Mono', 'Consolas', monospace; }
+    </style>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0e0a08" />
+      <stop offset="50%"  stop-color="#1c1008" />
+      <stop offset="100%" stop-color="#0a0e18" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02" />
+    </linearGradient>
+
+    <!-- source card: Claude Mythos -->
+    <linearGradient id="srcCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#2d1a0e" />
+      <stop offset="100%" stop-color="#1a0e06" />
+    </linearGradient>
+    <!-- target card: Qwythos -->
+    <linearGradient id="dstCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#0e1a2d" />
+      <stop offset="100%" stop-color="#060e1a" />
+    </linearGradient>
+    <!-- mid card: 500M tokens -->
+    <linearGradient id="midCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#1a1208" />
+      <stop offset="100%" stop-color="#100c04" />
+    </linearGradient>
+
+    <!-- pill gradients -->
+    <linearGradient id="chip1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="chip2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60a5fa" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="chip3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+
+    <!-- distill arrow gradient -->
+    <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#f59e0b" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1060" cy="100" r="210" fill="#d97706" opacity="0.06" />
+  <circle cx="80"   cy="540" r="250" fill="#3b82f6" opacity="0.05" />
+  <circle cx="560"  cy="320" r="300" fill="#f59e0b" opacity="0.025" />
+
+  <!-- card frame -->
+  <rect x="68" y="62" width="1064" height="506" rx="28"
+        fill="url(#glass)" stroke="#f59e0b" stroke-opacity="0.14" stroke-width="1" />
+
+  <!-- eyebrow -->
+  <text x="112" y="136" class="f-inter"
+        font-size="13" font-weight="500" fill="#f59e0b" letter-spacing="4" opacity="0.8">
+    EMPERO AI · LOCAL LLM · REASONING MODEL · WINDOWS
+  </text>
+
+  <!-- main title -->
+  <text x="112" y="218" class="f-inter"
+        font-size="72" font-weight="700" fill="#fef3c7" letter-spacing="-1.5">
+    Qwythos-9B
+  </text>
+
+  <!-- subtitle -->
+  <text x="112" y="278" class="f-inter"
+        font-size="32" font-weight="600" fill="#e2e8f0" letter-spacing="-0.3">
+    用 Claude 数据蒸馏出来的本地推理模型
+  </text>
+
+  <!-- description -->
+  <text x="112" y="328" class="f-inter"
+        font-size="20" font-weight="400" fill="#fbbf24" letter-spacing="0.1" opacity="0.85">
+    1M 上下文 · 原生函数调用 · Apache 2.0 · Windows 完整安装教程
+  </text>
+
+  <!-- pills -->
+  <!-- pill 1: 9B 推理模型  x=112 w=152 cx=188 -->
+  <rect x="112" y="368" width="152" height="40" rx="20" fill="url(#chip1)" />
+  <text x="188" y="394" class="f-inter"
+        font-size="15" font-weight="600" fill="#451a03"
+        text-anchor="middle">9B 推理模型</text>
+
+  <!-- pill 2: LM Studio  x=276 w=128 cx=340 -->
+  <rect x="276" y="368" width="128" height="40" rx="20" fill="url(#chip2)" />
+  <text x="340" y="394" class="f-inter"
+        font-size="15" font-weight="600" fill="#0c1a3d"
+        text-anchor="middle">LM Studio</text>
+
+  <!-- pill 3: llama.cpp  x=416 w=120 cx=476 -->
+  <rect x="416" y="368" width="120" height="40" rx="20" fill="url(#chip3)" />
+  <text x="476" y="394" class="f-inter"
+        font-size="15" font-weight="600" fill="#1e0a4a"
+        text-anchor="middle">llama.cpp</text>
+
+  <!-- pill 4: Apache 2.0  x=548 w=120 cx=608 -->
+  <rect x="548" y="368" width="120" height="40" rx="20"
+        fill="none" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="608" y="394" class="f-inter"
+        font-size="15" font-weight="500" fill="#fcd34d"
+        text-anchor="middle">Apache 2.0</text>
+
+  <!-- ── right panel: distillation flow diagram ── -->
+
+  <!-- SOURCE: Claude Mythos card -->
+  <rect x="772" y="116" width="292" height="100" rx="14"
+        fill="url(#srcCard)" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5" />
+  <!-- icon dot -->
+  <circle cx="800" cy="154" r="8" fill="#f59e0b" opacity="0.9" />
+  <text x="818" y="148" class="f-inter"
+        font-size="19" font-weight="700" fill="#fef3c7">Claude Mythos</text>
+  <text x="818" y="172" class="f-mono"
+        font-size="13" fill="#92400e">閉源商業模型</text>
+  <text x="800" y="204" class="f-mono"
+        font-size="12" fill="#78350f" text-anchor="start">500M+ token traces</text>
+
+  <!-- DISTILL arrow (dashed, gradient) -->
+  <!-- vertical line -->
+  <line x1="918" y1="216" x2="918" y2="268"
+        stroke="url(#arrowGrad)" stroke-width="2"
+        stroke-dasharray="5 3" stroke-linecap="round" />
+  <!-- arrow head -->
+  <polygon points="909,263 918,280 927,263" fill="#60a5fa" opacity="0.85" />
+  <!-- label -->
+  <rect x="862" y="232" width="112" height="24" rx="12" fill="#1a1208" />
+  <text x="918" y="249" class="f-inter"
+        font-size="12" font-weight="600" fill="#fbbf24"
+        text-anchor="middle">蒸馏 / Distill</text>
+
+  <!-- MID: Training card -->
+  <rect x="772" y="280" width="292" height="88" rx="14"
+        fill="url(#midCard)" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1" />
+  <text x="918" y="314" class="f-inter"
+        font-size="17" font-weight="600" fill="#fcd34d"
+        text-anchor="middle">Empero rethink 工具</text>
+  <text x="918" y="338" class="f-mono"
+        font-size="12" fill="#92400e"
+        text-anchor="middle">CoT 生成 + 全参数微调</text>
+  <text x="918" y="358" class="f-mono"
+        font-size="12" fill="#78350f"
+        text-anchor="middle">Qwen3.5-9B base</text>
+
+  <!-- arrow mid → dst -->
+  <line x1="918" y1="368" x2="918" y2="400"
+        stroke="#60a5fa" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+  <polygon points="909,396 918,412 927,396" fill="#60a5fa" opacity="0.85" />
+
+  <!-- DST: Qwythos card -->
+  <rect x="772" y="412" width="292" height="106" rx="14"
+        fill="url(#dstCard)" stroke="#60a5fa" stroke-opacity="0.6" stroke-width="1.5" />
+  <circle cx="800" cy="448" r="8" fill="#60a5fa" opacity="0.9" />
+  <text x="818" y="442" class="f-inter"
+        font-size="19" font-weight="700" fill="#bfdbfe">Qwythos-9B</text>
+  <text x="818" y="463" class="f-mono"
+        font-size="12" fill="#1e40af">开源 · Apache 2.0</text>
+  <!-- stats row -->
+  <text x="786" y="492" class="f-mono"
+        font-size="12" fill="#93c5fd">1M ctx</text>
+  <text x="848" y="492" class="f-mono"
+        font-size="12" fill="#6ee7b7">+34 MMLU</text>
+  <text x="924" y="492" class="f-mono"
+        font-size="12" fill="#fcd34d">Q4_K_M</text>
+  <text x="990" y="492" class="f-mono"
+        font-size="12" fill="#c4b5fd">9.4B</text>
+  <!-- bottom bar -->
+  <rect x="772" y="504" width="292" height="14" rx="0"
+        style="clip-path:inset(0 0 0 0 round 0 0 14px 14px)"
+        fill="#1e3a5f" opacity="0.6" />
+  <rect x="772" y="504" width="195" height="14"
+        style="clip-path:inset(0 0 0 0 round 0 0 0 14px)"
+        fill="#3b82f6" opacity="0.5" />
+  <text x="918" y="514" class="f-inter"
+        font-size="10" font-weight="500" fill="#bfdbfe"
+        text-anchor="middle">VRAM Q4_K_M ≈ 5.5 GB</text>
+</svg>
