@@ -1,0 +1,48 @@
+---
+import type { CollectionEntry } from "astro:content";
+import path from "node:path";
+import { formatDateToYYYYMMDD } from "../utils/date-utils";
+import { getDir, getPostUrlBySlug } from "../utils/url-utils";
+import ImageWrapper from "./misc/ImageWrapper.astro";
+
+interface Props {
+	entry: CollectionEntry<"posts">;
+	featured?: boolean;
+}
+const { entry, featured = false } = Astro.props;
+const { title, category, description, published, image } = entry.data;
+const { remarkPluginFrontmatter } = await entry.render();
+const href = getPostUrlBySlug(entry.slug);
+const date = formatDateToYYYYMMDD(published);
+const summary = description || remarkPluginFrontmatter.excerpt || "";
+const minutes = Math.max(1, Number(remarkPluginFrontmatter.minutes) || 1);
+const fallbackLetter =
+	category === "科技简报"
+		? "N"
+		: category === "加密观察"
+			? "M"
+			: category === "设计与开发"
+				? "D"
+				: "U";
+---
+<article class:list={["editorial-card", { "featured-card": featured }]}>
+  <a href={href} class="card-art" tabindex="-1" aria-hidden="true">
+    {image ? (
+      <ImageWrapper src={image} basePath={path.join("content/posts/", getDir(entry.id))} alt="" class="w-full h-full" />
+    ) : (
+      <div class="card-art-fallback" data-topic={category}><span class="fallback-symbol">{fallbackLetter}<span>.</span></span><small>{category || "UPSUBS"} · {date}</small></div>
+    )}
+  </a>
+  <div class="card-content">
+    <div class="card-meta">
+      <span class="category-label">{category || "随笔"}</span>
+      <span class="meta-dot" aria-hidden="true"></span>
+      <time datetime={published.toISOString()}>{date}</time>
+      <span class="meta-dot" aria-hidden="true"></span>
+      <span>{minutes} 分钟阅读</span>
+    </div>
+    <h2><a href={href}>{title}</a></h2>
+    <p>{summary}</p>
+    {featured && <a class="card-read" href={href}>阅读全文 <span aria-hidden="true">↗</span></a>}
+  </div>
+</article>

@@ -1,23 +1,95 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Pagination from "../components/control/Pagination.astro";
-import PostPage from "../components/PostPage.astro";
+import EditorialPostCard from "../components/EditorialPostCard.astro";
 import { PAGE_SIZE } from "../constants/constants";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
-import { getSortedPosts } from "../utils/content-utils";
+import { getCategoryList, getSortedPosts } from "../utils/content-utils";
+import { getCategoryUrl, url } from "../utils/url-utils";
 
 export const getStaticPaths = (async ({ paginate }) => {
 	const allBlogPosts = await getSortedPosts();
 	return paginate(allBlogPosts, { pageSize: PAGE_SIZE });
 }) satisfies GetStaticPaths;
-// https://github.com/withastro/astro/issues/6507#issuecomment-1489916992
-
 const { page } = Astro.props;
-
-const len = page.data.length;
+const isHome = page.currentPage === 1;
+const longform = isHome ? await getSortedPosts() : [];
+const featured =
+	longform.find(
+		(entry) => !["科技简报", "加密观察"].includes(entry.data.category || ""),
+	) || page.data[0];
+const latest = isHome
+	? page.data.filter((entry) => entry.id !== featured?.id)
+	: page.data;
+const categories = await getCategoryList();
+const topics = [
+	{
+		label: "AI 与自动化",
+		index: "01",
+		detail: "模型、Agent 与工程应用",
+		categories: ["AI Agent", "AI教程", "AI"],
+		icon: "◎",
+	},
+	{
+		label: "设计与开发",
+		index: "02",
+		detail: "Web、开发工具与设计规范",
+		categories: ["设计与开发", "SEO教程"],
+		icon: "⌘",
+	},
+	{
+		label: "科技简报",
+		index: "03",
+		detail: "值得关注的科技新进展",
+		categories: ["科技简报"],
+		icon: "≋",
+	},
+	{
+		label: "加密观察",
+		index: "04",
+		detail: "市场、机构资金与研究",
+		categories: ["加密观察"],
+		icon: "↗",
+	},
+];
+const topicLink = (items: string[]) =>
+	url(
+		"/archive/?" +
+			items.map((item) => "category=" + encodeURIComponent(item)).join("&"),
+	);
 ---
-
-<MainGridLayout>
-    <PostPage page={page}></PostPage>
-    <Pagination class="mx-auto onload-animation" page={page} style={`animation-delay: calc(var(--content-delay) + ${(len)*50}ms)`}></Pagination>
+<MainGridLayout title={isHome ? undefined : `文章 · 第 ${page.currentPage} 页`} description="优阅 UPSUBS，关注 AI、软件开发、自动化、科技趋势与加密资产，分享实用技术与有判断的阅读。">
+  {isHome && (
+    <>
+      <section class="editorial-hero" aria-labelledby="home-heading">
+        <div class="hero-copy">
+          <div class="hero-edition"><span class="status-indicator"></span> UPSUBS JOURNAL <span class="hero-edition-rule"></span> 技术 · 观察 · 实践</div>
+          <h1 id="home-heading">读懂技术，<br />把知识变成<span>行动。</span></h1>
+          <p class="hero-subtitle">从人工智能与自动化，到软件开发与市场观察。记录真实的探索，分享值得长期积累的知识。</p>
+          <div class="hero-actions"><a class="primary-action" href="#latest" data-no-swup>开始阅读 <span aria-hidden="true">↓</span></a><a class="secondary-action" href={url("/about/")}>了解优阅 <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-index"><span><strong>{page.total}</strong> 篇文章</span><span><strong>{categories.length}</strong> 个主题</span><span>持续更新</span></div>
+        </div>
+        {featured && <div class="lead-story"><div class="lead-label"><span>精选文章</span><span>FEATURED STORY</span></div><EditorialPostCard entry={featured} featured /></div>}
+      </section>
+      <section class="topics-section" aria-labelledby="topics-heading">
+        <div class="section-heading"><div><span class="section-kicker">EXPLORE</span><h2 id="topics-heading">探索主题</h2></div><a href={url("/archive/")}>全部主题 <span aria-hidden="true">↗</span></a></div>
+        <div class="topic-grid">
+          {topics.map((topic) => {
+            const count = categories.filter((category) => topic.categories.includes(category.name)).reduce((n, category) => n + category.count, 0);
+            return <a class="topic-card" href={topicLink(topic.categories)}>
+              <span class="topic-top"><span class="topic-icon" aria-hidden="true">{topic.icon}</span><span class="topic-index">{topic.index}</span></span>
+              <strong>{topic.label}</strong><p>{topic.detail}</p><span class="topic-count">{count ? `${count} 篇文章` : "内容即将上线"} <span aria-hidden="true">↗</span></span>
+            </a>;
+          })}
+        </div>
+      </section>
+    </>
+  )}
+  <section id="latest" class="latest-section" aria-labelledby="latest-heading">
+    <div class="section-heading"><div><span class="section-kicker">{isHome ? "THE FEED" : "JOURNAL"}</span><h2 id="latest-heading">{isHome ? "近期文章" : `文章 · 第 ${page.currentPage} 页`}</h2></div><a href={url("/archive/")}>查看归档 <span aria-hidden="true">↗</span></a></div>
+    <div class="post-grid">{latest.map((entry) => <EditorialPostCard entry={entry} />)}</div>
+    {latest.length === 0 && <p class="empty-state">更多文章正在准备中。</p>}
+    <div class="pagination-wrap"><Pagination page={page} /></div>
+  </section>
+  {isHome && <section class="all-categories"><h2>全部分类</h2><div>{categories.map((category) => <a href={getCategoryUrl(category.name)}>{category.name} <span>{category.count}</span></a>)}</div></section>}
 </MainGridLayout>

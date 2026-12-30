@@ -16,7 +16,7 @@ export const siteConfig: SiteConfig = {
 		fixed: false, // Hide the theme color picker for visitors
 	},
 	banner: {
-		enable: true,
+		enable: false,
 		src: "assets/images/demo-banner.jpeg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 		position: "center", // Equivalent to object-position, only supports 'top', 'center', 'bottom'. 'center' by default
 		credit: {
@@ -74,8 +74,8 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/demo-avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "优阅博客",
-	bio: "专注 Astro,TypeScript,Cloudflare 实战教程,分享效率工具与成长思考,开发笔记,持续成长记录.",
+	name: "优阅",
+	bio: "关注人工智能、软件开发与自动化，记录技术实践、研究与值得积累的知识。",
 	links: [],
 };
 
